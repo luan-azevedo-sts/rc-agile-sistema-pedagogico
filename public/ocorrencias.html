@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Ocorrências</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+
+        <h2>RC Agile</h2>
+
+        <ul>
+
+            <li>
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="jovens.html">
+                    Jovens
+                </a>
+            </li>
+            <li>
+                 <a href="educadores.html">
+                     👩‍🏫 Educadores
+                 </a>
+            </li>
+
+            <li>
+                <a href="ocorrencias.html">
+                    Ocorrências
+                </a>
+            </li>
+
+            <li>
+                <a href="turmas.html">
+                   🏫 Turmas
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <main class="content">
+
+        <h1>Registro de Ocorrências</h1>
+
+        <div class="formulario">
+
+           <select id="jovem">
+
+</select>
+
+            <select id="tipo">
+
+                <option>Falta</option>
+
+                <option>Elogio</option>
+
+                <option>Destaque</option>
+
+                <option>Advertência</option>
+
+                <option>Observação</option>
+
+            </select>
+
+            <input
+                type="text"
+                id="descricao"
+                placeholder="Descrição">
+
+            <button onclick="salvarOcorrencia()">
+
+                Registrar
+
+            </button>
+
+        </div>
+<div style="margin-bottom:20px;">
+
+    <label>
+
+        Filtrar por Turma
+
+    </label>
+
+    <select id="filtroTurma">
+
+        <option value="">
+            Todas as Turmas
+        </option>
+
+    </select>
+
+</div>
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Jovem</th>
+
+                    <th>Tipo</th>
+
+                    <th>Descrição</th>
+
+                    <th>Educador</th>
+
+                    <th>Data</th>
+
+                    <th>Status</th>
+
+                    <th>Ações</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tabelaOcorrencias">
+
+            </tbody>
+
+        </table>
+
+    </main>
+
+</div>
+
+<script src="js/ocorrencias.js"></script>
+<script src="js/permissoes.js"></script>
+</body>
+
+</html>

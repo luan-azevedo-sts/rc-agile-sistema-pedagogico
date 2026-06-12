@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RC Agile - Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <nav class="sidebar">
+
+        <div class="logo">
+
+            <h2>
+                🏢 Rede Cidadã
+            </h2>
+
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="dashboard.html">
+                    📊 Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="jovens.html">
+                    <i class="fa-solid fa-user-graduate"></i> Jovens
+                </a>
+            </li>
+
+            <li>
+                <a href="educadores.html">
+                    <i class="fa-solid fa-chalkboard-user"></i> Educadores
+                </a>
+            </li>
+
+            <li>
+                <a href="ocorrencias.html">
+                    <i class="fa-solid fa-file-pen"></i> Ocorrências
+                </a>
+            </li>
+
+            <li>
+                <a href="kanban.html">
+                    📋 Kanban
+                </a>
+            </li>
+
+            <li>
+                <a href="turmas.html">
+                    <i class="fa-solid fa-school"></i> Turmas
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <main class="content">
+
+        <div class="header-dashboard">
+
+            <div>
+
+                <h1>Bem-vinda, Bruna Almeida</h1>
+
+                <p>
+                    Educadora - Sexta-Manhã ADM
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="cards">
+
+            <div class="dashboard-card">
+
+    <span>👨‍🎓</span>
+
+    <h2 id="totalJovens">0</h2>
+
+    <p>Jovens</p>
+
+</div>
+
+<div class="dashboard-card">
+
+    <span>🏫</span>
+
+    <h2 id="totalTurmas">0</h2>
+
+    <p>Turmas</p>
+
+</div>
+
+<div class="dashboard-card">
+
+    <span>👩‍🏫</span>
+
+    <h2 id="totalEducadores">0</h2>
+
+    <p>Educadores</p>
+
+</div>
+
+<div class="dashboard-card">
+
+    <span>⏳</span>
+
+    <h2 id="pendentes">0</h2>
+
+    <p>Pendências</p>
+
+</div>
+<div class="dashboard-card">
+
+    <span>📝</span>
+
+    <h2 id="totalOcorrencias">0</h2>
+
+    <p>Ocorrências</p>
+
+</div>
+
+<div class="dashboard-card">
+
+    <i class="fa-solid fa-circle-check"></i>
+
+    <h2 id="aprovadas">0</h2>
+
+    <p>Aprovadas</p>
+
+</div>
+
+<div class="dashboard-card">
+
+    <i class="fa-solid fa-circle-xmark"></i>
+
+    <h2 id="rejeitadas">0</h2>
+
+    <p>Rejeitadas</p>
+
+</div>
+
+        </div>
+
+        <div class="atalhos">
+
+            <a href="jovens.html" class="atalho">
+                Gerenciar Jovens
+            </a>
+
+            <a href="ocorrencias.html" class="atalho">
+                Registrar Ocorrências
+            </a>
+
+            <a href="kanban.html" class="atalho">
+                Abrir Kanban
+            </a>
+
+        </div>
+
+        <div class="painel">
+
+            <h2>
+                Jovens da Turma Sexta-Manhã ADM
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Nome</th>
+
+                        <th>Empresa</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="jovens">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="painel">
+
+    <h2>
+        📢 Alertas Pedagógicos
+    </h2>
+
+    <div id="alertas">
+
+    </div>
+
+</div>
+
+<div class="painel">
+
+    <h2>
+        🏆 Ranking dos Jovens
+    </h2>
+
+    <div id="ranking">
+
+    </div>
+
+</div>
+
+<div class="painel">
+
+    <h2>
+        🚦 Semáforo Pedagógico
+    </h2>
+
+    <div id="semaforo">
+
+    </div>
+
+</div>
+
+<div class="painel">
+
+    <h2>
+        📚 Centro Ágil
+    </h2>
+
+    <div id="progressoTurma">
+
+    </div>
+
+</div>
+
+
+        <div class="painel">
+
+    <h2>
+        Ocorrências por Tipo
+    </h2>
+
+    <canvas id="graficoOcorrencias"></canvas>
+
+</div>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="js/dashboard.js"></script>
+
+<a
+    href="/api/relatorio"
+    target="_blank"
+    class="atalho"
+>
+    📄 Gerar Relatório
+</a>
+
+<script src="js/permissoes.js"></script>
+</body>
+
+</html>

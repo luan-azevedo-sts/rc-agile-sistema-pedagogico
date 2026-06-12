@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Educadores</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+
+        <h2>🏢 Rede Cidadã</h2>
+
+        <ul>
+
+            <li><a href="dashboard.html">📊 Dashboard</a></li>
+
+            <li><a href="jovens.html">👨‍🎓 Jovens</a></li>
+
+            <li><a href="ocorrencias.html">📝 Ocorrências</a></li>
+
+            <li><a href="kanban.html">📋 Kanban</a></li>
+
+            <li><a href="educadores.html">👩‍🏫 Educadores</a></li>
+            
+            <li><a href="turmas.html">🏫 Turmas</a></li>
+
+        </ul>
+
+    </aside>
+
+    <main class="content">
+
+        <h1>Gestão de Educadores</h1>
+
+        <div class="formulario">
+
+            <input
+                type="text"
+                id="nome"
+                placeholder="Nome">
+
+            <input
+                type="text"
+                id="formacao"
+                placeholder="Formação">
+
+            <input
+                type="text"
+                id="email"
+                placeholder="Email">
+
+            <input
+                type="text"
+                id="turma"
+                placeholder="Turma">
+
+            <select id="perfil">
+
+                <option value="educador">
+                    Educador
+                </option>
+
+                <option value="gestor">
+                    Gestor
+                </option>
+
+            </select>
+
+            <button onclick="salvarEducador()">
+                Salvar
+            </button>
+
+        </div>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Nome</th>
+
+                    <th>Formação</th>
+
+                    <th>Email</th>
+
+                    <th>Turma</th>
+
+                    <th>Perfil</th>
+
+                    <th>Ações</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tabelaEducadores">
+
+            </tbody>
+
+        </table>
+
+    </main>
+
+</div>
+
+<script src="js/educadores.js"></script>
+<script src="js/permissoes.js"></script>
+
+</body>
+
+</html>

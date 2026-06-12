@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+
+<title>Kanban Pedagógico</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+
+        <h2>RC Agile</h2>
+
+        <ul>
+
+            <li><a href="dashboard.html">Dashboard</a></li>
+
+            <li><a href="jovens.html">Jovens</a></li>
+            <li>
+                <a href="educadores.html">
+                    👩‍🏫 Educadores
+                </a>
+            </li>
+
+            <li><a href="ocorrencias.html">Ocorrências</a></li>
+
+            <li><a href="kanban.html">Kanban</a></li>
+
+            <li>
+               <a href="turmas.html">
+                   🏫 Turmas
+               </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <main class="content">
+
+        <h1>Kanban Pedagógico</h1>
+
+        <div class="kanban-board">
+
+            <div
+                class="coluna"
+                id="naoAbordado">
+
+                <h2>🔵 Não Abordado</h2>
+
+            </div>
+
+            <div
+                 class="coluna"
+                 id="emAndamento">
+
+                 <h2>🟡 Em Andamento</h2>
+
+            </div>
+            <div
+                 class="coluna"
+                 id="concluido">
+
+                 <h2>🟢 Concluído</h2>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/kanban.js"></script>
+<script src="js/permissoes.js"></script>
+</body>
+</html>
